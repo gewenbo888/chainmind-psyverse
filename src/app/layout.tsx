@@ -68,9 +68,44 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "ChainMind — 链脑",
+    url: "https://chainmind.psyverse.fun/",
+    applicationCategory: "SecurityApplication",
+    operatingSystem: "Any",
+    isAccessibleForFree: true,
+    inLanguage: ["en", "zh-CN"],
+    description:
+      "Interactive cognitive system for blockchain security, trust assumptions, cross-chain risk simulation, and Psy Protocol architecture.",
+    author: {
+      "@type": "Person",
+      name: "Gewenbo",
+      url: "https://psyverse.fun",
+      sameAs: ["https://psyverse.fun/payment", "https://psyverse.fun/pay"],
+    },
+    isPartOf: { "@type": "WebSite", name: "Psyverse", url: "https://psyverse.fun/" },
+    relatedLink: [
+      "https://bluefruit.psyverse.fun/",
+      "https://ai-for-money.psyverse.fun/",
+      "https://aha.psyverse.fun/",
+      "https://architect.psyverse.fun/",
+      "https://convergence.psyverse.fun/",
+      "https://ideaspace.psyverse.fun/",
+      "https://ledger.psyverse.fun/",
+      "https://psyverse.fun/pay",
+      "https://psyverse.fun/payment",
+    ],
+  };
+
   return (
     <html lang="en" className={`${outfit.variable} ${inter.variable} ${mono.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <CMProvider>
           <Nav />
           {children}
