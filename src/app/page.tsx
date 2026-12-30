@@ -157,26 +157,26 @@ export default function Home() {
           </h2>
           <p className="prose-body mb-10 max-w-3xl">
             {lang === "zh"
-              ? "散买各类 SaaS 与 AI API 每月烧掉 $2,043 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 99 款在线工具后，第 1 步是直接把 97 套自托管 Node/CLI 源码包（$59 对比单买 $2,043 立省 $1,984）与 18 万字《现实主权》数字 OS（¥99 / $29）打包交付，支持 5 链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
-              : "Renting fragmented SaaS & AI APIs drains $2,043 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 99 live tools, step 1 is bundling all 97 self-hosted Node/CLI kits ($59 vs $2,043 — save $1,984) plus the 180k-word Reality Sovereignty Digital OS ($29) with 0%-fee 5-chain USDC/USDT, PayPal & WeChat/Alipay checkout."}
+              ? "散买各类 SaaS 与 AI API 每月烧掉 $2,214 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 108 款在线工具后，第 1 步先拿 $9 核心 5 件套 Starter Pack（省 $86），或直接把 106 套自托管 Node/CLI 源码包（$59 对比 $2,214 省 $2,155）与《现实主权》数字 OS（¥99 / $29）打包带走。"
+              : "Renting fragmented SaaS & AI APIs drains $2,214 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 108 live tools, step 1 is starting with our $9 Top-5 Starter Pack ($95 value — save $86) or bundling all 106 self-hosted Node/CLI kits ($59 vs $2,214 — save $2,155) plus the Reality Sovereignty Digital OS ($29)."}
           </p>
           <div className="grid gap-px bg-smoke/40 md:grid-cols-2">
             <a
-              href="https://psyverse.fun/pay?src=chainmind-psyverse&sku=master"
+              href="https://sovereign-ai.psyverse.fun/?src=chainmind-psyverse&tier=starter#bundle-checkout"
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-ink p-8 transition-colors hover:bg-ink2 md:p-10"
             >
               <div className="font-mono text-xs tracking-[0.2em] text-blueprint">
-                {lang === "zh" ? "旗舰著作 · ¥99 / ¥199 · $29 / $49" : "DIGITAL OS · $29 / $49 · ¥99 / ¥199"}
+                {lang === "zh" ? "低门槛入门 · $9 对比 $95（省 $86）" : "STARTER PACK · $9 VS $95 (SAVE $86)"}
               </div>
               <h3 className="display-3 mt-3 transition-colors group-hover:text-blueprint">
-                {lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}
+                {lang === "zh" ? "Sovereign AI 核心 5 件套 ($9) →" : "$9 Top-5 Starter Pack (ZIP) →"}
               </h3>
               <p className="prose-body mt-3">
                 {lang === "zh"
-                  ? "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库，直连 0% 抽成主权收银台。"
-                  : "94-page vector PDF + offline Web-Book + Obsidian vault covering sovereign systems and direct checkout."}
+                  ? "含 CacheMint + TokenMargin + PayRail + ShipGuard + SkillGuard，支持 5 链 USDC/USDT、PayPal 与微信 ¥65 秒发。"
+                  : "CacheMint + TokenMargin + PayRail + ShipGuard + SkillGuard MIT source ZIP with instant 5-chain USDC/USDT or PayPal checkout."}
               </p>
             </a>
             <a
@@ -186,19 +186,22 @@ export default function Home() {
               className="group bg-ink p-8 transition-colors hover:bg-ink2 md:p-10"
             >
               <div className="font-mono text-xs tracking-[0.2em] text-psy">
-                {lang === "zh" ? "生产源码合辑 · $59 对比 $2,043（省 $1,984）" : "PRODUCTION BUNDLE · $59 VS $2,043 (SAVE $1,984)"}
+                {lang === "zh" ? "全栈源码合辑 · $59 对比 $2,214（省 $2,155）" : "FULL BUNDLE · $59 VS $2,214 (SAVE $2,155)"}
               </div>
               <h3 className="display-3 mt-3 transition-colors group-hover:text-psy">
-                {lang === "zh" ? "Sovereign AI 97 件套源码包（99 工具）→" : "Sovereign AI All-97-Kit Bundle (99 Tools) →"}
+                {lang === "zh" ? "Sovereign AI All-106-Kit（108 工具）→" : "Sovereign AI All-106-Kit Bundle (108 Tools) →"}
               </h3>
               <p className="prose-body mt-3">
                 {lang === "zh"
-                  ? "99 款在线 Base USDC x402 API & MCP 端点 + 97 套 MIT 自托管源码包，支持 5 链 USDC/USDT 秒验解锁。"
-                  : "99 live Base USDC x402 APIs & MCP endpoints plus 97 MIT self-hosted kits with 5-chain USDC/USDT verification."}
+                  ? "108 款在线 Base USDC x402 API & MCP 端点 + 106 套 MIT 自托管源码包 + 《现实主权》数字 OS（¥99/$29）。"
+                  : "108 live Base USDC x402 APIs & MCP endpoints plus 106 MIT self-hosted kits with 5-chain USDC/USDT verification."}
               </p>
             </a>
           </div>
           <div className="mt-6 flex flex-wrap gap-6 font-mono text-[11px] uppercase tracking-[0.16em] text-bone">
+            <a href="https://psyverse.fun/pay?src=chainmind-psyverse&sku=master" target="_blank" rel="noopener noreferrer" className="quiet-link">
+              {lang === "zh" ? "《现实主权》数字 OS ($29) ↗" : "Reality Sovereignty ($29) ↗"}
+            </a>
             <a href="https://sovereign-ai.psyverse.fun/sample?src=chainmind-psyverse" target="_blank" rel="noopener noreferrer" className="quiet-link">
               {lang === "zh" ? "免费试用包 ↗" : "Free Sample Kit ↗"}
             </a>
