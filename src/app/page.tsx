@@ -157,8 +157,8 @@ export default function Home() {
           </h2>
           <p className="prose-body mb-10 max-w-3xl">
             {lang === "zh"
-              ? "散买各类 SaaS 与 AI API 每月烧掉 $2,214 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 108 款在线工具后，第 1 步先拿 $9 核心 5 件套 Starter Pack（省 $86），或直接把 106 套自托管 Node/CLI 源码包（$59 对比 $2,214 省 $2,155）与《现实主权》数字 OS（¥99 / $29）打包带走。"
-              : "Renting fragmented SaaS & AI APIs drains $2,214 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 108 live tools, step 1 is starting with our $9 Top-5 Starter Pack ($95 value — save $86) or bundling all 106 self-hosted Node/CLI kits ($59 vs $2,214 — save $2,155) plus the Reality Sovereignty Digital OS ($29)."}
+              ? "散买各类 SaaS 与 AI API 每月烧掉 $2,632 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 130 款在线工具后，第 1 步先拿 $9 核心 5 件套 Starter Pack（省 $86），或直接把 128 套自托管 Node/CLI 源码包（$59 对比 $2,632 省 $2,573）与《现实主权》数字 OS（¥99 / $29）打包带走。"
+              : "Renting fragmented SaaS & AI APIs drains $2,632 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 130 live tools, step 1 is starting with our $9 Top-5 Starter Pack ($95 value — save $86) or bundling all 128 self-hosted Node/CLI kits ($59 vs $2,632 — save $2,573) plus the Reality Sovereignty Digital OS ($29)."}
           </p>
           <div className="grid gap-px bg-smoke/40 md:grid-cols-2">
             <a
@@ -186,15 +186,15 @@ export default function Home() {
               className="group bg-ink p-8 transition-colors hover:bg-ink2 md:p-10"
             >
               <div className="font-mono text-xs tracking-[0.2em] text-psy">
-                {lang === "zh" ? "全栈源码合辑 · $59 对比 $2,214（省 $2,155）" : "FULL BUNDLE · $59 VS $2,214 (SAVE $2,155)"}
+                {lang === "zh" ? "全栈源码合辑 · $59 对比 $2,632（省 $2,573）" : "FULL BUNDLE · $59 VS $2,632 (SAVE $2,573)"}
               </div>
               <h3 className="display-3 mt-3 transition-colors group-hover:text-psy">
-                {lang === "zh" ? "Sovereign AI All-106-Kit（108 工具）→" : "Sovereign AI All-106-Kit Bundle (108 Tools) →"}
+                {lang === "zh" ? "Sovereign AI All-128-Kit（130 工具）→" : "Sovereign AI All-128-Kit Bundle (130 Tools) →"}
               </h3>
               <p className="prose-body mt-3">
                 {lang === "zh"
-                  ? "108 款在线 Base USDC x402 API & MCP 端点 + 106 套 MIT 自托管源码包 + 《现实主权》数字 OS（¥99/$29）。"
-                  : "108 live Base USDC x402 APIs & MCP endpoints plus 106 MIT self-hosted kits with 5-chain USDC/USDT verification."}
+                  ? "130 款在线 Base USDC x402 API & MCP 端点 + 128 套 MIT 自托管源码包 + 《现实主权》数字 OS（¥99/$29）。"
+                  : "130 live Base USDC x402 APIs & MCP endpoints plus 128 MIT self-hosted kits with 5-chain USDC/USDT verification."}
               </p>
             </a>
           </div>

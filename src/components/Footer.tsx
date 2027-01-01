@@ -8,6 +8,7 @@ const ECOSYSTEM_LINKS = [
   { href: "https://convergence.psyverse.fun", en: "Convergence", zh: "趋同图谱" },
   { href: "https://ideaspace.psyverse.fun", en: "IdeaSpace", zh: "概念空间" },
   { href: "https://ledger.psyverse.fun", en: "Ledger", zh: "生命账簿" },
+  { href: "https://litho.psyverse.fun/?src=chainmind-psyverse", en: "Litho Workbench", zh: "光刻协作台" },
   { href: "https://bluefruit.psyverse.fun/?src=chainmind-psyverse", en: "BlueFruit", zh: "蓝果短剧" },
   { href: "https://ai-for-money.psyverse.fun/?src=chainmind-psyverse", en: "AI for Money", zh: "AI for Money" },
   { href: "https://potential.psyverse.fun", en: "Potential", zh: "繁星计划" },
@@ -17,10 +18,10 @@ const ECOSYSTEM_LINKS = [
   { href: "https://psyverse-os.psyverse.fun", en: "Psyverse OS", zh: "主权OS" },
   { href: "https://genesis.psyverse.fun", en: "Genesis", zh: "文明推演" },
   { href: "https://sovereign-ai.psyverse.fun/?src=chainmind-psyverse&tier=starter#bundle-checkout", en: "$9 Top-5 Starter", zh: "$9 核心5件套" },
-  { href: "https://sovereign-ai.psyverse.fun/?src=chainmind-psyverse", en: "Sovereign AI Hub (108 Tools)", zh: "Sovereign AI（108 工具）" },
+  { href: "https://sovereign-ai.psyverse.fun/?src=chainmind-psyverse", en: "Sovereign AI Hub (130 Tools)", zh: "Sovereign AI（130 工具）" },
   { href: "https://psyverse.fun/atlas?src=chainmind-psyverse", en: "Atlas", zh: "生态图谱" },
   { href: "https://psyverse.fun/pay?src=chainmind-psyverse&sku=master", en: "Reality Sovereignty", zh: "《现实主权》" },
-  { href: "https://psyverse.fun/pay?src=chainmind-psyverse&sku=sovereign-ai#arsenal", en: "All-106-Kit ($59)", zh: "106件套源码($59)" },
+  { href: "https://psyverse.fun/pay?src=chainmind-psyverse&sku=sovereign-ai#arsenal", en: "All-128-Kit ($59)", zh: "128件套源码($59)" },
   { href: "https://psyverse.fun/payment?src=chainmind-psyverse", en: "Settlement", zh: "官方收款" },
 ];
 
